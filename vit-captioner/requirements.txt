@@ -1,2 +1,5 @@
 gradio
+transformers
 pillow
+accelerate
+sentencepiece
