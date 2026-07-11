@@ -14,6 +14,14 @@ An AI-powered Image Captioning System developed using **Python**, **Gradio**, an
 
 ---
 
+# 👥 Core Development Team
+
+- **Jomari Angelo Tamson** (@Jom412)
+- **Jethro Cortez** (@Jethro-Cortez)
+- **Jose Enrique Vilora** (@VIJeno)
+
+---
+
 ## Technologies Used
 
 - Python 3.10+
